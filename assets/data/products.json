@@ -1,0 +1,14 @@
+[
+  {
+    "nama": "Laptop",
+    "harga": 8000000
+  },
+  {
+    "nama": "Mouse",
+    "harga": 150000
+  },
+  {
+    "nama": "Keyboard",
+    "harga": 300000
+  }
+]
